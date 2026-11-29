@@ -509,3 +509,26 @@ Repository Release Governance has been incorporated into Repository Governance a
 No unresolved engineering issues remain.
 
 Repository approved for Commit Readiness.
+
+
+---
+
+## EA-R058 — Repository Snapshot Inspection & Targeted Extraction Governance
+
+Engineering Asset **EA-R058 – Repository Snapshot Inspection & Targeted
+Extraction Governance** successfully completed the Repository Engineering
+lifecycle.
+
+Repository Snapshot Inspection & Targeted Extraction Governance has been
+incorporated into Repository Governance and now governs:
+
+- deterministic repository snapshot inspection;
+- deterministic targeted extraction of repository files;
+- archive boundary governance;
+- snapshot-based verification governance;
+- evidence limitation governance;
+- repository-wide snapshot review governance.
+
+No unresolved engineering issues remain.
+
+Repository approved for Commit Readiness.

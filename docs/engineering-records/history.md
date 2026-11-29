@@ -357,3 +357,19 @@ Published tag: `EA-R056`
 Repository Release Governance established deterministic governance for repository release construction, release versioning, release evidence, release verification, release publication, and release completion following approved repository publication.
 
 The engineering activity formalized release lifecycle governance, release version governance, release evidence governance, release verification governance, release approval governance, and release publication governance while preserving all previously approved Repository Governance authority boundaries.
+
+
+---
+
+## EA-R058 — Repository Snapshot Inspection & Targeted Extraction Governance
+
+Repository Snapshot Inspection & Targeted Extraction Governance established
+deterministic governance for inspecting repository snapshot archives when
+`.git` metadata is unavailable, including targeted extraction of repository
+files within size limits, archive boundary handling, evidence limitation
+governance, and snapshot-based verification workflows.
+
+The engineering activity formalized deterministic snapshot review boundaries,
+targeted file extraction governance, repository comparison governance, and
+evidence limitation governance while preserving all previously approved
+Repository Governance authority boundaries.

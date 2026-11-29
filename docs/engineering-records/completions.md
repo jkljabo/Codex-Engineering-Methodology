@@ -472,3 +472,23 @@ Engineering Completion Gate successfully verified:
 - release approval governance;
 - release publication governance; and
 - repository-wide release governance.
+
+
+---
+
+## EA-R058 — Repository Snapshot Inspection & Targeted Extraction Governance
+
+**Completion Status:** Complete
+
+Repository Snapshot Inspection & Targeted Extraction Governance has been
+incorporated into the authoritative repository.
+
+Engineering Completion Gate successfully verified:
+
+- deterministic repository snapshot inspection governance;
+- targeted extraction governance;
+- archive boundary governance;
+- snapshot-based verification governance;
+- evidence limitation governance;
+- producer–consumer integrity;
+- repository-wide snapshot inspection governance.

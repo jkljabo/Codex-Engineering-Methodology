@@ -514,3 +514,33 @@ Repository engineering stages completed:
 - Repository Commit Verification
 
 Repository Release Governance is now established as the authoritative governance framework for deterministic repository release construction, release versioning, release evidence, release verification, release publication, and release completion.
+
+
+---
+
+## EA-R058 — Repository Snapshot Inspection & Targeted Extraction Governance
+
+**Status:** Complete
+
+**Engineering Completion Gate:** Approved
+
+Repository engineering stages completed:
+
+- Story Planning
+- Repository Implementation Package
+- Repository Patch Specifications
+- Repository Patch Updates
+- Repository Patch Update Verification
+- Repository Asset Generation
+- Repository Asset Verification
+- Repository Mutation
+- Repository Mutation Verification
+- Repository Closeout
+- Repository Commit
+- Repository Commit Verification
+
+Repository Snapshot Inspection & Targeted Extraction Governance is now
+established as the authoritative governance framework for deterministic
+repository snapshot inspection, targeted extraction of repository files, archive
+boundary handling, and evidence limitation governance when `.git` metadata is
+unavailable.

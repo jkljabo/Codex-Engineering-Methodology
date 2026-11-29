@@ -427,3 +427,48 @@ Engineering Completion Gate successfully verified:
 - manifest lifecycle governance;
 - Engineering Completion Gate manifest integration; and
 - repository-wide Engineering Evidence Manifest Governance.
+
+
+---
+
+## EA-R056 — Repository Commit & Publication Governance
+
+**Completion Status:** Complete
+
+Repository Commit & Publication Governance has been incorporated into the
+authoritative repository.
+
+Engineering Completion Gate successfully verified:
+
+- deterministic repository commit governance;
+- deterministic repository publication governance;
+- repository publication sequencing;
+- repository state verification;
+- repository tag governance;
+- Publication Evidence Package (PEP) architecture;
+- Publication Completion Gate (PCG) integration;
+- repository publication verification; and
+- repository-wide repository commit and publication governance.
+
+Published commit: `a96b9fb`
+
+Published tag: `EA-R056`
+
+
+---
+
+## EA-R057 — Repository Release Governance
+
+**Completion Status:** Complete
+
+Repository Release Governance has been incorporated into the authoritative repository.
+
+Engineering Completion Gate successfully verified:
+
+- deterministic Repository Release architecture;
+- release version governance;
+- release evidence governance;
+- release verification governance;
+- release approval governance;
+- release publication governance; and
+- repository-wide release governance.

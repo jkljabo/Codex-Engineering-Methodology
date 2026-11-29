@@ -457,3 +457,60 @@ Repository engineering stages completed:
 - Repository Closeout
 
 Engineering Evidence Manifest Governance is now established as the authoritative governance framework for deterministic Engineering Evidence Manifests (EEMs), defining manifest architecture, mandatory metadata, evidence identity, traceability, lifecycle governance, integrity requirements, validation governance, and Engineering Completion Gate integration while preserving deterministic producer–consumer relationships throughout Repository Governance.
+
+
+---
+
+## EA-R056 — Repository Commit & Publication Governance
+
+**Status:** Complete
+
+**Engineering Completion Gate:** Approved
+
+Repository engineering stages completed:
+
+- Story Planning
+- Repository Implementation Package
+- Repository Patch Specifications
+- Repository Patch Updates
+- Repository Patch Update Verification
+- Repository Asset Generation
+- Repository Asset Verification
+- Repository Mutation
+- Repository Mutation Verification
+- Repository Closeout
+- Repository Commit
+- Repository Commit Verification
+
+Repository Commit & Publication Governance is now established as the
+authoritative governance framework for deterministic repository commit
+sequencing, repository publication sequencing, repository state verification,
+repository tag governance, Publication Evidence Packages (PEPs), Publication
+Completion Gates (PCGs), and deterministic producer–consumer publication
+relationships throughout Repository Governance.
+
+
+---
+
+## EA-R057 — Repository Release Governance
+
+**Status:** Complete
+
+**Engineering Completion Gate:** Approved
+
+Repository engineering stages completed:
+
+- Story Planning
+- Repository Implementation Package
+- Repository Patch Specifications
+- Repository Patch Updates
+- Repository Patch Update Verification
+- Repository Asset Generation
+- Repository Asset Verification
+- Repository Mutation
+- Repository Mutation Verification
+- Repository Closeout
+- Repository Commit
+- Repository Commit Verification
+
+Repository Release Governance is now established as the authoritative governance framework for deterministic repository release construction, release versioning, release evidence, release verification, release publication, and release completion.

@@ -462,3 +462,50 @@ Engineering Evidence Manifest Governance has been incorporated into Repository G
 No unresolved engineering issues remain.
 
 Repository approved for Commit Readiness.
+
+
+---
+
+## EA-R056 — Repository Commit & Publication Governance
+
+Engineering Asset **EA-R056 – Repository Commit & Publication Governance**
+successfully completed the Repository Engineering lifecycle.
+
+Repository Commit & Publication Governance has been incorporated into Repository
+Governance and now governs:
+
+- deterministic repository commit governance;
+- deterministic repository publication governance;
+- repository publication sequencing;
+- repository state verification;
+- repository tag governance;
+- Publication Evidence Package (PEP) architecture;
+- Publication Completion Gate (PCG) integration;
+- repository publication verification; and
+- repository-wide repository commit and publication governance.
+
+No unresolved engineering issues remain.
+
+Repository approved for Commit Readiness.
+
+
+---
+
+## EA-R057 — Repository Release Governance
+
+Engineering Asset **EA-R057 – Repository Release Governance** successfully completed the Repository Engineering lifecycle.
+
+Repository Release Governance has been incorporated into Repository Governance and now governs:
+
+- deterministic repository release construction;
+- deterministic repository release versioning;
+- deterministic repository release evidence;
+- deterministic repository release verification;
+- deterministic repository release approval;
+- deterministic repository release publication;
+- deterministic repository release completion; and
+- repository-wide release governance.
+
+No unresolved engineering issues remain.
+
+Repository approved for Commit Readiness.

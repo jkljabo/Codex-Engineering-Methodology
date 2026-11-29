@@ -329,3 +329,31 @@ The engineering activity formalized reproducible PowerShell evidence generation,
 Engineering Evidence Manifest Governance established deterministic governance for Engineering Evidence Manifests (EEMs) as the authoritative repository index describing every Engineering Evidence Package generated throughout the Repository Engineering lifecycle.
 
 The engineering activity formalized deterministic manifest structure, mandatory metadata, evidence identity and traceability, manifest integrity verification, lifecycle governance, validation governance, Engineering Completion Gate integration, and producer–consumer relationships while preserving all previously approved Repository Governance authority boundaries.
+
+
+---
+
+## EA-R056 — Repository Commit & Publication Governance
+
+Repository Commit & Publication Governance established deterministic governance
+for repository commit and repository publication as the authoritative transition
+from approved repository mutations to immutable published repository state.
+
+The engineering activity formalized deterministic commit readiness, repository
+state verification, repository publication sequencing, repository tag governance,
+Publication Evidence Package governance, Publication Completion Gate governance,
+repository publication verification, and producer–consumer relationships while
+preserving all previously approved Repository Governance authority boundaries.
+
+Published commit: `a96b9fb`
+
+Published tag: `EA-R056`
+
+
+---
+
+## EA-R057 — Repository Release Governance
+
+Repository Release Governance established deterministic governance for repository release construction, release versioning, release evidence, release verification, release publication, and release completion following approved repository publication.
+
+The engineering activity formalized release lifecycle governance, release version governance, release evidence governance, release verification governance, release approval governance, and release publication governance while preserving all previously approved Repository Governance authority boundaries.

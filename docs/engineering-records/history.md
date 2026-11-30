@@ -373,3 +373,21 @@ The engineering activity formalized deterministic snapshot review boundaries,
 targeted file extraction governance, repository comparison governance, and
 evidence limitation governance while preserving all previously approved
 Repository Governance authority boundaries.
+
+
+---
+
+## EA-R059 — Repository Lifecycle Observability Governance
+
+Repository Lifecycle Observability Governance established deterministic governance
+for lifecycle status reporting and stage-boundary observability so future
+engineering cycles clearly show current state, current objective, current
+authority, whether repository mutation is happening, whether engineering
+decisions are allowed, where the process is headed next, and whether the current
+step is normal, corrective, or verification-only.
+
+The engineering activity formalized lifecycle status block governance,
+stage-boundary clarity governance, snapshot-versus-git-state evidence
+boundaries, verify-versus-mutate boundaries, and stop-and-not-reapply behavior
+while preserving all previously approved Repository Governance authority
+boundaries.

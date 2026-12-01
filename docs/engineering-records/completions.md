@@ -532,3 +532,23 @@ Engineering Completion Gate successfully verified:
 - project review boundary governance;
 - discovery evidence boundaries;
 - repository-wide project discovery governance.
+
+
+---
+
+## EA-P002 — Project Intake & Scoping Governance
+
+**Completion Status:** Complete
+
+Project Intake & Scoping Governance has been incorporated into the authoritative repository.
+
+Engineering Completion Gate successfully verified:
+
+- deterministic project intake;
+- project intake boundary governance;
+- initial scope framing governance;
+- source-material identification governance;
+- discovery entry-point governance;
+- in-scope versus out-of-scope governance;
+- discovery evidence intake boundaries;
+- repository-wide project intake governance.

@@ -400,3 +400,12 @@ boundaries.
 Project Discovery & Assessment Governance established deterministic governance for systematically reviewing an unfamiliar project and producing a complete discovery analysis that clearly identifies what exists, what is missing, what is correct, what is unclear, what needs to be defined, and what needs to be changed next.
 
 The engineering activity formalized project inventory governance, gap analysis governance, issue and ambiguity identification governance, what-is / what-needs-to-be governance, project review boundary governance, and discovery evidence boundaries while preserving all previously approved governance authority boundaries.
+
+
+---
+
+## EA-P002 — Project Intake & Scoping Governance
+
+Project Intake & Scoping Governance established deterministic governance for entering an unfamiliar project into the discovery workflow with clear boundaries, known inputs, and an explicit starting point for inventory and analysis.
+
+The engineering activity formalized project intake boundary governance, initial scope framing governance, source-material identification governance, discovery entry-point governance, in-scope versus out-of-scope governance, and discovery evidence intake boundaries while preserving all previously approved governance authority boundaries.

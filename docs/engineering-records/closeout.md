@@ -575,3 +575,23 @@ Project Discovery & Assessment Governance has been incorporated into Repository 
 No unresolved engineering issues remain.
 
 Repository approved for Commit Readiness.
+
+
+---
+
+## EA-P002 — Project Intake & Scoping Governance
+
+Engineering Asset **EA-P002 – Project Intake & Scoping Governance** successfully completed the Repository Engineering lifecycle.
+
+Project Intake & Scoping Governance has been incorporated into Repository Governance and now governs:
+
+- deterministic project intake;
+- deterministic initial scope framing;
+- deterministic source-material identification;
+- deterministic discovery entry-point designation;
+- project intake boundary governance;
+- repository-wide project intake and scoping.
+
+No unresolved engineering issues remain.
+
+Repository approved for Commit Readiness.

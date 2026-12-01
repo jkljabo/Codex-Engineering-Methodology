@@ -391,3 +391,12 @@ stage-boundary clarity governance, snapshot-versus-git-state evidence
 boundaries, verify-versus-mutate boundaries, and stop-and-not-reapply behavior
 while preserving all previously approved Repository Governance authority
 boundaries.
+
+
+---
+
+## EA-P001 — Project Discovery & Assessment Governance
+
+Project Discovery & Assessment Governance established deterministic governance for systematically reviewing an unfamiliar project and producing a complete discovery analysis that clearly identifies what exists, what is missing, what is correct, what is unclear, what needs to be defined, and what needs to be changed next.
+
+The engineering activity formalized project inventory governance, gap analysis governance, issue and ambiguity identification governance, what-is / what-needs-to-be governance, project review boundary governance, and discovery evidence boundaries while preserving all previously approved governance authority boundaries.

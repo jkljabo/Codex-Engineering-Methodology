@@ -249,3 +249,8 @@ Successful completion verifies:
 - implementation completeness.
 
 Only after successful ECG completion may repository assets become authoritative.
+
+
+## CEM-E — Engineering Execution Governance
+
+- ENGINEERING-EXECUTION-LIFECYCLE-GOVERNANCE.md

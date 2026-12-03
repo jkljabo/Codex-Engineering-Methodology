@@ -6,6 +6,8 @@ Project Intake & Scoping Governance establishes deterministic governance for pro
 
 This governance preserves repository governance continuity and eliminates execution-time engineering decisions.
 
+Successful completion of Project Intake & Scoping transitions the engineering effort into Project Discovery Classification Governance.
+
 ## Authority
 
 Project Intake & Scoping Governance derives its authority from the previously approved CEM governance architecture and operates as the authoritative governance for project intake and scoping activities.

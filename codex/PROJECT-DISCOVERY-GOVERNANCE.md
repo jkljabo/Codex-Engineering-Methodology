@@ -6,6 +6,8 @@ Project Discovery & Assessment Governance establishes deterministic governance f
 
 This governance preserves repository governance continuity and eliminates execution-time engineering decisions.
 
+Project Discovery & Assessment Governance is followed by Project Intake & Scoping Governance and Project Discovery Classification Governance before engineering implementation planning begins.
+
 ## Authority
 
 Project Discovery & Assessment Governance derives its authority from the previously approved CEM governance architecture and operates as the authoritative governance for project discovery and assessment activities.

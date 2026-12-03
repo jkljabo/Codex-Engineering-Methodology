@@ -6,3 +6,8 @@ Added the canonical Engineering Execution Lifecycle Governance defining determin
 ## EA-E002 — Engineering Work Item Governance
 
 Added the canonical Engineering Work Item Governance defining engineering work item classifications, lifecycle states, ownership, accountability, producer–consumer relationships, traceability requirements, completion criteria, closure criteria, and governance invariants.
+
+
+## EA-E003 — Engineering Dependency Governance
+
+Added the canonical Engineering Dependency Governance defining dependency classifications, lifecycle, ownership, stewardship, declaration, discovery, validation, verification, producer–consumer dependency relationships, traceability, dependency risk and impact governance, completion criteria, and governance invariants.

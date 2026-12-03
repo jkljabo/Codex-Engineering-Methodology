@@ -468,3 +468,35 @@ Integrated Engineering Work Item Governance with the Engineering Execution Lifec
 Repository Review completed successfully.
 
 Ready for Commit.
+
+
+## EA-E003 — Engineering Dependency Governance
+
+**Epic:** CEM-E — Engineering Execution Governance
+
+**Engineering Activity:** Engineering Execution Governance
+
+Implemented the canonical Engineering Dependency Governance for the Codex Engineering Methodology.
+
+Established deterministic governance for engineering dependencies by defining:
+
+- Engineering dependency classifications
+- Dependency lifecycle
+- Ownership and stewardship
+- Dependency declaration
+- Dependency discovery
+- Producer–consumer dependency relationships
+- Dependency validation
+- Dependency verification
+- Dependency traceability
+- Dependency risk and impact governance
+- Dependency completion criteria
+- Governance invariants
+
+Integrated Engineering Dependency Governance with Engineering Execution Lifecycle Governance (EA-E001) and Engineering Work Item Governance (EA-E002) while preserving governance ownership boundaries with Repository Foundation, Repository Governance, and Project Discovery Governance.
+
+**Repository Status**
+
+Repository Review completed successfully.
+
+Ready for Commit.

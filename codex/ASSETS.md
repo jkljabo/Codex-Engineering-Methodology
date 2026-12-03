@@ -255,3 +255,5 @@ Only after successful ECG completion may repository assets become authoritative.
 
 - ENGINEERING-EXECUTION-LIFECYCLE-GOVERNANCE.md
 - ENGINEERING-WORK-ITEM-GOVERNANCE.md
+- ENGINEERING-DEPENDENCY-GOVERNANCE.md
+

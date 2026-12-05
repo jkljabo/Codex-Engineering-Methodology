@@ -556,6 +556,8 @@ Completed Engineering Lifecycle
 | EA-E001 — Engineering Execution Lifecycle Governance | Complete |
 | EA-E002 — Engineering Work Item Governance | Complete |
 | EA-E003 — Engineering Dependency Governance | Complete |
-| EA-E004 — Engineering Evidence Governance | Repository Closeout Complete — Ready for Commit |
+| EA-E004 — Engineering Evidence Governance | Complete |
+| EA-E005 — Engineering Verification Governance | Repository Closeout Complete — Ready for Commit |
+| EA-E006 — Engineering Verification Gate Governance | Repository Closeout Complete — Ready for Commit |
 
 

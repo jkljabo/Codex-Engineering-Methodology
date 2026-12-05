@@ -1,0 +1,289 @@
+# Engineering Verification Governance
+
+## Purpose
+
+This document establishes the canonical governance for Engineering Verification within the Codex Engineering Methodology (CEM).
+
+Engineering Verification Governance defines how engineering correctness is objectively confirmed throughout deterministic engineering execution. It governs verification planning, execution, accountability, evidence requirements, completion, and consumption while integrating with the Engineering Execution Lifecycle and related governance domains.
+
+Verification provides formal confirmation that engineering outputs satisfy their defined objectives, governing requirements, declared acceptance criteria, and applicable repository governance.
+
+---
+
+# Scope
+
+This governance applies to all engineering verification activities performed within an authoritative CEM repository.
+
+Engineering Verification Governance establishes governance for:
+
+- engineering verification objectives;
+- verification classifications;
+- verification lifecycle;
+- verification ownership;
+- verification accountability;
+- verification planning;
+- verification execution;
+- verification inputs;
+- verification outputs;
+- verification evidence;
+- producer–consumer verification relationships;
+- verification completion;
+- verification governance invariants.
+
+This document governs verification activities only.
+
+It does not redefine:
+
+- Engineering Execution Lifecycle Governance;
+- Engineering Work Item Governance;
+- Engineering Dependency Governance;
+- Engineering Evidence Governance;
+- Repository Governance;
+- Project Discovery Governance.
+
+---
+
+# Authority
+
+This document is the authoritative governance for Engineering Verification.
+
+It governs how engineering verification activities are performed throughout the Engineering Execution Lifecycle.
+
+Engineering execution sequencing remains governed by:
+
+- ENGINEERING-EXECUTION-LIFECYCLE-GOVERNANCE.md
+
+Engineering work item governance remains governed by:
+
+- ENGINEERING-WORK-ITEM-GOVERNANCE.md
+
+Engineering dependency governance remains governed by:
+
+- ENGINEERING-DEPENDENCY-GOVERNANCE.md
+
+Engineering evidence governance remains governed by:
+
+- ENGINEERING-EVIDENCE-GOVERNANCE.md
+
+---
+
+# Engineering Verification Objectives
+
+Engineering verification shall ensure that engineering outputs:
+
+- satisfy approved engineering objectives;
+- comply with applicable governance;
+- satisfy declared completion criteria;
+- preserve deterministic engineering execution;
+- maintain repository consistency;
+- preserve engineering traceability.
+
+Verification provides objective confirmation of engineering correctness before downstream consumption.
+
+---
+
+# Engineering Verification Classifications
+
+Engineering verification shall be classified according to its engineering purpose.
+
+Canonical classifications include:
+
+- Planning Verification
+- Discovery Verification
+- Implementation Verification
+- Review Verification
+- Correction Verification
+- Closeout Verification
+- Commit Verification
+- Publication Verification
+- Retrospective Verification
+- Completion Verification
+- Repository Verification
+- Governance Verification
+
+Future classifications shall be introduced through approved governance while preserving historical verification records.
+
+---
+
+# Engineering Verification Lifecycle
+
+Engineering verification progresses through the following lifecycle:
+
+1. Planned
+2. Prepared
+3. Executed
+4. Evaluated
+5. Verified
+6. Approved
+7. Consumed
+8. Archived
+
+Each lifecycle transition shall preserve engineering evidence and traceability.
+
+---
+
+# Verification Ownership and Accountability
+
+Every verification activity shall identify:
+
+- one verification owner;
+- one accountable engineering authority;
+- one governed engineering scope;
+- defined verification objectives;
+- declared completion criteria.
+
+Ownership establishes responsibility for execution.
+
+Accountability establishes responsibility for verification correctness and acceptance.
+
+---
+
+# Verification Planning
+
+Verification planning shall define:
+
+- verification scope;
+- governing authority;
+- verification objectives;
+- required inputs;
+- expected outputs;
+- completion criteria;
+- required evidence;
+- downstream consumers.
+
+Verification shall be planned before execution begins.
+
+---
+
+# Verification Execution
+
+Verification execution shall objectively evaluate engineering outputs against approved governance and declared completion criteria.
+
+Verification shall:
+
+- evaluate engineering correctness;
+- evaluate governance compliance;
+- evaluate engineering completeness;
+- evaluate deterministic execution;
+- document findings;
+- produce verification evidence.
+
+Verification activities shall remain repeatable and deterministic.
+
+---
+
+# Verification Inputs
+
+Verification inputs may include:
+
+- approved engineering plans;
+- repository assets;
+- engineering work items;
+- dependency information;
+- engineering evidence;
+- repository governance;
+- engineering records;
+- engineering outputs generated by upstream lifecycle stages.
+
+All verification inputs shall be authoritative.
+
+---
+
+# Verification Outputs
+
+Verification outputs shall include:
+
+- verification findings;
+- verification disposition;
+- identified deficiencies;
+- required corrective actions, if applicable;
+- verification evidence;
+- verification completion status.
+
+Outputs shall be preserved as authoritative engineering evidence.
+
+---
+
+# Verification Evidence Requirements
+
+Every verification activity shall produce engineering evidence sufficient to demonstrate:
+
+- verification scope;
+- evaluated inputs;
+- governing authority;
+- verification methodology;
+- findings;
+- disposition;
+- completion status;
+- downstream consumers.
+
+Verification evidence shall comply with Engineering Evidence Governance.
+
+---
+
+# Producer–Consumer Relationships
+
+Verification activities consume authoritative engineering outputs and produce authoritative verification evidence.
+
+Typical producer–consumer relationships include:
+
+- Story Planning → Planning Verification
+- Repository Asset Generation → Repository Review Verification
+- Repository Review → Repository Closeout Verification
+- Repository Closeout → Commit Verification
+- Commit → Publish Verification
+- Publish → Engineering Completion Verification
+
+Each verification output becomes an authoritative input for downstream engineering activities.
+
+---
+
+# Verification Completion Criteria
+
+Verification is complete when:
+
+- approved verification scope has been executed;
+- required inputs evaluated;
+- findings documented;
+- verification evidence produced;
+- completion criteria satisfied;
+- verification disposition established;
+- downstream consumers identified;
+- verification records preserved.
+
+Incomplete verification shall not satisfy Engineering Completion requirements.
+
+---
+
+# Governance Invariants
+
+Engineering Verification Governance shall satisfy the following invariants:
+
+1. Every verification activity shall have one accountable owner.
+2. Verification shall consume authoritative engineering inputs.
+3. Verification shall produce authoritative engineering evidence.
+4. Verification shall be objective and repeatable.
+5. Verification shall preserve deterministic execution.
+6. Verification findings shall be traceable.
+7. Verification completion shall precede downstream consumption.
+8. Verification records shall be retained as engineering evidence.
+9. Verification governance shall preserve canonical ownership boundaries.
+10. Engineering Completion shall require successful verification.
+
+---
+
+# Canonical References
+
+This governance complements, but does not supersede, the following canonical repository assets:
+
+- `codex/ENGINEERING-EXECUTION-LIFECYCLE-GOVERNANCE.md`
+- `codex/ENGINEERING-WORK-ITEM-GOVERNANCE.md`
+- `codex/ENGINEERING-DEPENDENCY-GOVERNANCE.md`
+- `codex/ENGINEERING-EVIDENCE-GOVERNANCE.md`
+- `codex/EXECUTION.md`
+- `codex/EVIDENCE.md`
+- `docs/governance/repository-execution-runtime.md`
+- `docs/governance/repository-execution-evidence.md`
+- `docs/governance/repository-patch-governance.md`
+
+Engineering Verification Governance serves as the authoritative governance for engineering verification while remaining consistent with all existing canonical governance throughout the Codex Engineering Methodology.

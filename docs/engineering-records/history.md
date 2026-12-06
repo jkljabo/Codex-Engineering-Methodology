@@ -608,3 +608,20 @@ Ready for Commit Preparation.
 Introduced deterministic governance for lifecycle transition authorization.
 
 Established Lifecycle Gates as first-class governance objects while reusing Engineering Verification Gate authority established by EA-E006.
+
+
+## EA-E008 — Engineering Execution State Governance
+
+Established Engineering Execution State as a first-class governance object.
+
+Introduced deterministic governance for:
+
+- execution state ownership;
+- execution state persistence;
+- execution state continuation;
+- execution state suspension;
+- execution state resumption;
+- execution state completion;
+- execution state termination;
+- canonical execution state transitions;
+- governance integration with EA-E006 and EA-E007.

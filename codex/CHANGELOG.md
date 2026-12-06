@@ -71,3 +71,34 @@ Extended Engineering Execution Governance by requiring:
 - deterministic producer–consumer lifecycle progression;
 - traceability from lifecycle authorization to verified repository evidence;
 - prohibition of skipped or out-of-order lifecycle gates.
+
+
+## EA-E008 — Engineering Execution State Governance
+
+Added the canonical Engineering Execution State Governance framework.
+
+Introduced:
+
+- Engineering Execution State as a first-class governance object.
+- Canonical Engineering Execution State Model.
+- Deterministic Execution State Transition Rules.
+- Canonical Execution State Transition Matrix.
+- Engineering Execution State ownership and persistence governance.
+- Engineering Continuation governance.
+- Engineering Session Suspension governance.
+- Engineering Session Resumption governance.
+- Engineering Session Completion governance.
+- Engineering Session Termination governance.
+- Integration with Engineering Verification Gate Governance (EA-E006).
+- Integration with Engineering Lifecycle Gate Governance (EA-E007).
+- Extended deterministic Engineering Execution State Governance Invariants.
+
+Established Engineering Execution State as the authoritative governance model consumed by Engineering Lifecycle Gates, Engineering Verification Gates, Engineering Records, Repository Governance, and Engineering Continuation Packages.
+
+Extended Engineering Execution Governance by requiring:
+
+- one authoritative Engineering Execution State per Engineering Session;
+- deterministic state transitions authorized exclusively through Engineering Lifecycle Gates;
+- validation of state transitions through Engineering Verification Gates;
+- immutable execution state history;
+- end-to-end producer–consumer traceability across the Engineering Execution Lifecycle.

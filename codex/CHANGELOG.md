@@ -102,3 +102,37 @@ Extended Engineering Execution Governance by requiring:
 - validation of state transitions through Engineering Verification Gates;
 - immutable execution state history;
 - end-to-end producer–consumer traceability across the Engineering Execution Lifecycle.
+
+
+## EA-E009 — Engineering Execution Control Governance
+
+Established Engineering Execution Control as the authoritative governance model defining engineering execution authority throughout the Engineering Execution Lifecycle.
+
+Added deterministic governance for:
+
+- Engineering Execution Control Model;
+- Engineering Actors;
+- Execution Authority Ownership;
+- Authorized Repository Operations;
+- Execution Authorization Rules;
+- Execution Control Lifecycle Operations;
+- Delegation of Authority;
+- Revocation of Authority;
+- Canonical Execution Control Responsibility Matrix;
+- Governance Invariants;
+- Repository Compliance Requirements;
+- Engineering Verification Requirements.
+
+Integrated Engineering Execution Control Governance with:
+
+- Engineering Verification Gate Governance (EA-E006);
+- Engineering Lifecycle Gate Governance (EA-E007);
+- Engineering Execution State Governance (EA-E008).
+
+Extended Engineering Execution Governance by requiring:
+
+- deterministic ownership of execution authority;
+- explicit authorization boundaries for repository operations;
+- controlled delegation and revocation of execution authority;
+- separation of execution control from execution state, lifecycle transitions, and verification authority;
+- complete producer–consumer traceability for execution control decisions.
